@@ -1,0 +1,10 @@
+﻿.venv/
+data/raw/
+.kaggle/
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+.DS_Store
+Thumbs.db
+
+.env
